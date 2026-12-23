@@ -1,0 +1,25 @@
+GenreID,genre_fr,famille
+1,Western,Action et aventure
+2,Drame,Drame et société
+3,Science-fiction,Imaginaire
+4,Action,Action et aventure
+5,Guerre,Action et aventure
+6,Romance,Drame et société
+7,Comédie,Comédie et famille
+8,Aventure,Action et aventure
+9,Thriller,Suspense et crime
+10,Horreur,Imaginaire
+11,Animation,Comédie et famille
+12,Fantastique,Imaginaire
+13,Histoire,Drame et société
+14,Crime,Suspense et crime
+17,Arts martiaux,Action et aventure
+18,Mystère,Suspense et crime
+19,Biographie,Drame et société
+20,Comédie musicale,Comédie et famille
+22,Sport,Drame et société
+24,Documentaire,Drame et société
+25,Catastrophe,Action et aventure
+26,Famille,Comédie et famille
+27,Comédie romantique,Comédie et famille
+28,Awful (valeur source),Autre

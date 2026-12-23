@@ -1,0 +1,2 @@
+# Moteur OLAP Atoti (Python 3.12 ou plus récent). Java est installé avec le paquet.
+atoti>=6.2
